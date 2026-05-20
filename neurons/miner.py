@@ -171,7 +171,7 @@ class Miner(BaseMinerNeuron):
         bt.logging.debug(f"[miner] Received {len(chunks)} chunk(s); first sizes={_preview(chunk_sizes)}")
 
         synapse.risk_scores = scores
-        synapse.predictions = [s >= 0.09 for s in scores]
+        synapse.predictions = [s >= 0.046 for s in scores]
         synapse.model_manifest = dict(self.model_manifest)
         bt.logging.info(
             f"[miner] Request result | chunks={len(chunks)} "
